@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Lee y Actualiza datos con room</string>
+    <string name="home_title">Inventory</string>
+    <string name="item_entry_title">Add Item</string>
+    <string name="item_details_title">Item Details</string>
+    <string name="item_edit_title">Edit Item</string>
+    <string name="add_item">Add Item</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="update">Update</string>
+    <string name="item_name_req">Item Name *</string>
+    <string name="item_price_req">Item Price *</string>
+    <string name="item_quantity_req">Quantity in Stock *</string>
+    <string name="required_fields">Fields marked with * are required</string>
+    <string name="no_item_description">No items saved.</string>
+    <string name="sold_out">Sold Out</string>
+    <string name="quantity">Quantity: %d</string>
+    <string name="price">Price: $%s</string>
+    <string name="delete_confirmation_dialog_title">Are you sure?</string>
+    <string name="delete_confirmation_dialog_message">Are you sure you want to delete this item?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="stock_in">Sell</string>
+</resources>
